@@ -19,18 +19,18 @@ Soon more details…
 
 ### 3) Items and NPC’s
 * Items:
-o Lantern
-o Camera
-o Lever
-o Alien teleportation device ( "Portum")
-o Identity card
-o Automatic rifle - ACR
-o Objects to hide: wardrobe, table, etc.
-o Paper Information
-o knives
-o Etc…
+  - Lantern
+  - Camera
+  - Lever
+  - Alien teleportation device ( "Portum")
+  - Identity card
+  - Automatic rifle - ACR
+  - Objects to hide: wardrobe, table, etc.
+  - Paper Information
+  - knives
+  - Etc…
 * NPC’s:
-o There are 1 alien who move from room to room, randomly.
+  - There are 1 alien who move from room to room, randomly.
 
 ### 4) Special Features
 * Alien teleportation device: It is a device that randomly teleports you to any room except the exit room.
