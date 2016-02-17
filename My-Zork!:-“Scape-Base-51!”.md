@@ -14,7 +14,7 @@ Soon more details…
 * Main character: You're a man 30 years lover aliens one day pours courage to enter the base 51. Not afraid of anything and can face all kinds of challenges that come your way ahead.
 
 ### 2) Game map
-![](https://raw.githubusercontent.com/elliotjb/Zork-Scape-Base-51/master/Zork_map.jpg)
+![](https://raw.githubusercontent.com/elliotjb/Zork-Scape-Base-51/master/Zork_map.jpg = 250x250)
 
 
 ### 3) Items and NPC’s
