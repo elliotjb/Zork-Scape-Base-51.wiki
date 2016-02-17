@@ -34,6 +34,7 @@ o There are 1 alien who move from room to room, randomly.
 
 ### 4) Special Features
 * Alien teleportation device: It is a device that randomly teleports you to any room except the exit room.
+
 ### 5) Win/Lose condition
 * Lose condition: You lose when you kill by the alien or out without the camera.
 * Win condition: To win this game you need to leave the base Socket with the camera
